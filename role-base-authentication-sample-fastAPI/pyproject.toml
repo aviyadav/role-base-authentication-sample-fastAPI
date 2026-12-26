@@ -1,0 +1,13 @@
+[project]
+name = "role-base-authentication-sample-fastapi"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "bcrypt>=5.1.0",
+    "fastapi>=0.168.5",
+    "passlib>=1.9.6",
+    "pydantic>=2.14.4",
+    "python-jose>=3.5.0",
+    "python-multipart>=0.0.37",
+    "uvicorn[standard]>=0.58.0",
+]
