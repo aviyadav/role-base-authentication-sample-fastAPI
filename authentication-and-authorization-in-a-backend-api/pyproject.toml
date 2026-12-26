@@ -1,0 +1,11 @@
+[project]
+name = "authentication-and-authorization-in-a-backend-api"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.168.5",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "python-multipart>=0.0.37",
+    "uvicorn>=0.58.0",
+]
